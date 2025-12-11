@@ -1,11 +1,11 @@
-package com.example.coursework2.;
+package com.example.coursework2;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ExamApplication {
+public class Coursework2Application {
     public static void main(String[] args) {
-        SpringApplication.run(ExamApplication.class, args);
+        SpringApplication.run(Coursework2Application.class, args);
     }
 }
